@@ -1,48 +1,54 @@
-# Bejawada Shekhar — Software & Data Portfolio
+# Bejawada Shekhar — Professional Portfolio
 
-A lightweight, responsive personal portfolio that links directly to documented software, statistics, machine-learning and learning-analytics projects.
+A responsive portfolio site for software engineering, applied AI, data analysis and learning analytics. The content has been aligned with the publicly indexed [LinkedIn profile](https://www.linkedin.com/in/shekhar925) and linked GitHub repositories.
 
-## Explore the portfolio
+## Portfolio sections
 
-- [Website source](index.html)
-- [Statistics — School-level ANOVA](https://github.com/Shekharbejawada925/statistics-projects)
-- [Causal inference and learning analytics](https://github.com/Shekharbejawada925/LA_project)
-- [Gaze and learning-behaviour analysis in R](https://github.com/Shekharbejawada925/LA_Reflect_Analysis)
-- [React course-management frontend](https://github.com/Shekharbejawada925/online-course-management)
-- [Machine-learning classification experiments](https://github.com/Shekharbejawada925/Ml)
-- [Deepfake detection project materials](https://github.com/Shekharbejawada925/deepfake)
+- **Introduction:** Software, applied AI and research focus
+- **Selected work:** Deepfake detection, AI chatbot, causal inference, statistics, learning analytics and React frontend work
+- **Education:** IIT Bombay (2026–2028 entry shown on LinkedIn) and Vignana Bharathi Institute of Technology (2021–2025 undergraduate period)
+- **Credentials:** Selected AICTE, Forage, MongoDB, Bluestock and HackerRank credentials listed on LinkedIn
+- **Technical skills:** Languages, libraries and integration tools used or mentioned in the source materials
+- **Contact:** LinkedIn, GitHub and email
 
-## Website technology
+## Run locally
 
-- Static HTML5
-- Modern CSS, including responsive grid layouts
-- Semantic sections and accessible navigation
-- No external JavaScript frameworks or build-time dependencies
-
-## Run the website locally
-
-Open `index.html` in a browser, or run:
+This project is a self-contained HTML/CSS website with no JavaScript build dependency.
 
 ```bash
 python -m http.server 8000
 ```
 
-Then visit `http://localhost:8000`.
+Open http://localhost:8000.
 
-## Deployment
+## Design
 
-GitHub Pages is enabled for this repository, but the live URL and publication configuration have not been verified in this review. Update the link here after checking the deployed page.
+- Responsive dark theme with typography-led layout
+- Sticky navigation and mobile-friendly project cards
+- Accessible focus indicators and reduced-motion support
+- Semantic HTML sections and search/social metadata
+- No external framework dependencies
 
-## Editorial standards
+## Sources and attribution
 
-The website describes technologies and research materials backed by linked repositories. It does not claim production readiness, independent dataset verification or measured model performance where supporting evidence is unavailable. Contributions and AI assistance should be credited truthfully.
+The profile content is based on publicly indexed LinkedIn information, reviewed in December 2026, plus the code and documents visible in the linked repositories.
 
-## Maintenance checklist
+**Important distinctions:**
+- LinkedIn's project descriptions are identified as profile-reported rather than independently tested deployments.
+- IIT Bombay's public indexed entry shows the period 2026–2028, but the specific degree is not visible in the retrieved excerpt.
+- Credentials and job simulations are displayed as credentials, not automatically treated as employment.
+- Source code repositories may not contain every feature described on LinkedIn.
+- All original project co-authorship and AI-assistance disclosures should be retained accurately.
 
-- Check external GitHub and contact links
-- Keep project summaries aligned with actual source code
-- Add screenshots only from working versions
-- Review published information and permissions before sharing
-- Verify mobile readability and keyboard navigation
+## Links
 
-**Contact:** [GitHub](https://github.com/Shekharbejawada925) · [LinkedIn](https://www.linkedin.com/in/shekhar-bejawada-3551a7341)
+- [Portfolio HTML](index.html)
+- [LinkedIn](https://www.linkedin.com/in/shekhar925)
+- [GitHub](https://github.com/Shekharbejawada925)
+- [Statistics Projects](https://github.com/Shekharbejawada925/statistics-projects)
+- [Learning Analytics & Causal Inference](https://github.com/Shekharbejawada925/LA_project)
+- [Deepfake Detection](https://github.com/Shekharbejawada925/deepfake)
+
+## Status
+
+Site source has been updated and committed. Live GitHub Pages publishing and mobile-browser behavior have not been independently tested in this update.
